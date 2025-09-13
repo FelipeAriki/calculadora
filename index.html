@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="./index.css" >
+    <title>Calculadora</title>
+</head>
+<body>
+    <div class="container">
+        <div class="sub-container">
+            <input type="text" id="input-numero"/>
+            <button type="button" class="quadrado" id="btn-apagar-tudo" onclick="apagarTudo()">apagar tudo</button>
+            <button type="button" class="quadrado" id="btn-apagar-um" onclick="apagarApenasUm()">apagar um número</button>
+        </div>
+        
+        <div class="sub-container">
+            <button type="button" class="quadrado" value="7" onclick="injetarValor(this)">7</button>
+            <button type="button" class="quadrado" value="8" onclick="injetarValor(this)">8</button>
+            <button type="button" class="quadrado" value="9" onclick="injetarValor(this)">9</button>
+            <button type="button" class="quadrado" value="*" onclick="injetarValor(this)">*</button>
+        </div>
+
+        <div class="sub-container">
+            <button type="button" class="quadrado" value="4" onclick="injetarValor(this)">4</button>
+            <button type="button" class="quadrado" value="5" onclick="injetarValor(this)">5</button>
+            <button type="button" class="quadrado" value="6" onclick="injetarValor(this)">6</button>
+            <button type="button" class="quadrado" value="-" onclick="injetarValor(this)">-</button>
+        </div>
+
+        <div class="sub-container">
+            <button type="button" class="quadrado" value="1" onclick="injetarValor(this)">1</button>
+            <button type="button" class="quadrado" value="2" onclick="injetarValor(this)">2</button>
+            <button type="button" class="quadrado" value="3" onclick="injetarValor(this)">3</button>
+            <button type="button" class="quadrado" value="+" onclick="injetarValor(this)">+</button>
+        </div>
+
+        <div class="sub-container">
+            <button type="button" class="quadrado" onclick="numeroNegativoPositivo(this)">+/-</button>
+            <button type="button" class="quadrado" value="0" onclick="injetarValor(this)">0</button>
+            <button type="button" class="quadrado" value="," onclick="injetarValor(this)">,</button>
+            <button type="button" class="quadrado" value="=" onclick="realizarCalculo()">=</button>
+        </div>
+    </div>
+
+    <div id="tabela-historico-contas"></div>
+</body>
+
+<script src="./index.js"></script>
+</html>

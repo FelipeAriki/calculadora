@@ -1,0 +1,138 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Container principal da calculadora */
+.container {
+  background: linear-gradient(135deg, #2c3e50, #4ca1af);
+  padding: 20px;
+}
+
+/* Sub-container para agrupar linhas */
+.sub-container {
+  display: flex;
+  justify-content: center;
+  margin: 5px 0;
+}
+
+/* Input */
+#input-numero {
+      margin-left: 116px;
+    height: 50px;
+    font-size: 18px;
+    text-align: right;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    background: #ecf0f1;
+    box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Botões */
+.quadrado {
+  width: 50px;
+  height: 50px;
+  margin: 5px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #34495e;
+  color: #fff;
+  box-shadow: 0 3px 5px rgba(0,0,0,0.3);
+  transition: all 0.2s ease-in-out;
+}
+
+.quadrado:hover {
+  background: #2c3e50;
+  transform: scale(1.05);
+}
+
+.quadrado:active {
+  transform: scale(0.95);
+}
+
+/* Botões especiais */
+#btn-apagar-tudo {
+  background: #e74c3c;
+}
+
+#btn-apagar-tudo:hover {
+  background: #c0392b;
+}
+
+#btn-apagar-um {
+  background: #f39c12;
+}
+
+#btn-apagar-um:hover {
+  background: #d35400;
+}
+
+.quadrado[value="="] {
+  background: #27ae60;
+}
+
+.quadrado[value="="]:hover {
+  background: #1e8449;
+}
+
+/* Tabela do histórico */
+#tabela-historico-contas {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+#tabela-historico-contas table {
+  border-collapse: collapse;
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+#tabela-historico-contas thead {
+  background: #34495e;
+  color: #fff;
+  font-size: 1rem;
+}
+
+#tabela-historico-contas th,
+#tabela-historico-contas td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+#tabela-historico-contas tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+#tabela-historico-contas tr:hover {
+  background: #f1f1f1;
+}
+
+/* Botão remover */
+#tabela-historico-contas button {
+  background: #e74c3c;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.2s;
+}
+
+#tabela-historico-contas button:hover {
+  background: #c0392b;
+}
